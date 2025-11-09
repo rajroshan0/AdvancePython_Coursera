@@ -1,0 +1,1 @@
+varA= str(input("Enter your name:"))varFile = open(varA, "r")varLine = varFile.readline()while (varLine != ""):    print (varLine)    varLine = varFile.readline()varFile.close()
