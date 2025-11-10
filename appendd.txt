@@ -1,0 +1,16 @@
+varFname = input("Enter your file name")
+varf3 = open(varfnme, 'a')
+varStr1 = input("Enter the string to append : \n" )
+varf3.write("\n")
+varf3.write(varStr1)
+varf3.close()
+print("the content of the file is : ")
+varf4 = open(open, 'r')
+varl1 = varf4.readline()
+while (varl1 != ""):
+	print(varl1)
+	varl1 = varf4.readline()
+varf4.close()
+
+I love being honest
+My name is roshan
